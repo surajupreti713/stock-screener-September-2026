@@ -904,8 +904,8 @@
     "in_earnings_season": true
   },
   "MOD": {
-    "last_updated": "2026-08-14T13:58:25.338471",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:27:48.543894",
+    "in_earnings_season": false
   },
   "MOH": {
     "last_updated": "2026-11-13T20:02:53.828309",
@@ -1044,8 +1044,8 @@
     "in_earnings_season": true
   },
   "MTZ": {
-    "last_updated": "2026-08-14T13:59:23.465957",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:28:46.350992",
+    "in_earnings_season": false
   },
   "MUFG": {
     "last_updated": "2026-11-13T20:03:50.813734",
@@ -1136,8 +1136,8 @@
     "in_earnings_season": true
   },
   "NGS": {
-    "last_updated": "2026-08-14T14:00:38.474461",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:30:01.526773",
+    "in_earnings_season": false
   },
   "NGVC": {
     "last_updated": "2026-11-04T20:15:20.804075",
@@ -1856,8 +1856,8 @@
     "in_earnings_season": true
   },
   "QUIK": {
-    "last_updated": "2026-08-14T14:08:22.585616",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:37:35.804849",
+    "in_earnings_season": false
   },
   "RAL": {
     "last_updated": "2026-11-13T20:12:47.975455",
@@ -4760,8 +4760,8 @@
     "in_earnings_season": true
   },
   "AMSC": {
-    "last_updated": "2026-08-06T14:31:41.420942",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T14:54:51.123922",
+    "in_earnings_season": false
   },
   "AMTB": {
     "last_updated": "2026-11-13T19:29:56.544461",
@@ -7804,8 +7804,8 @@
     "in_earnings_season": true
   },
   "WLDN": {
-    "last_updated": "2026-08-10T14:25:29.183191",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:51:47.511940",
+    "in_earnings_season": false
   },
   "WVE": {
     "last_updated": "2026-08-10T14:26:09.311228",
@@ -8096,7 +8096,7 @@
     "in_earnings_season": true
   },
   "BWXT": {
-    "last_updated": "2026-08-18T13:08:45.655860",
+    "last_updated": "2026-12-03T15:01:17.281070",
     "in_earnings_season": false
   },
   "CAMP": {
@@ -9053,6 +9053,22 @@
   },
   "AVZO": {
     "last_updated": "2026-12-02T10:37:41.032954",
+    "in_earnings_season": false
+  },
+  "AMRC": {
+    "last_updated": "2026-12-03T14:54:47.097886",
+    "in_earnings_season": false
+  },
+  "INFQ": {
+    "last_updated": "2026-12-03T15:20:16.259740",
+    "in_earnings_season": false
+  },
+  "PBT": {
+    "last_updated": "2026-12-03T15:34:19.532120",
+    "in_earnings_season": false
+  },
+  "RIOT": {
+    "last_updated": "2026-12-03T15:38:56.621199",
     "in_earnings_season": false
   }
 }
