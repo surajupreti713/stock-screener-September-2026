@@ -448,8 +448,8 @@
     "in_earnings_season": false
   },
   "KVHI": {
-    "last_updated": "2026-08-14T13:53:53.300896",
-    "in_earnings_season": true
+    "last_updated": "2026-12-10T03:16:08.732658",
+    "in_earnings_season": false
   },
   "LBRX": {
     "last_updated": "2026-11-13T19:58:45.671495",
@@ -9177,6 +9177,18 @@
   },
   "TCX": {
     "last_updated": "2026-12-09T00:17:22.361627",
+    "in_earnings_season": false
+  },
+  "FBIZ": {
+    "last_updated": "2026-12-10T03:04:51.669204",
+    "in_earnings_season": false
+  },
+  "PLBC": {
+    "last_updated": "2026-12-10T03:28:09.780011",
+    "in_earnings_season": false
+  },
+  "VNCE": {
+    "last_updated": "2026-12-10T03:43:02.820045",
     "in_earnings_season": false
   }
 }
