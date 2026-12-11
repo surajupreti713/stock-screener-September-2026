@@ -2288,8 +2288,8 @@
     "in_earnings_season": true
   },
   "SIF": {
-    "last_updated": "2026-08-10T14:15:32.307980",
-    "in_earnings_season": true
+    "last_updated": "2026-12-11T06:28:28.750430",
+    "in_earnings_season": false
   },
   "SIGI": {
     "last_updated": "2026-11-13T20:17:05.203918",
@@ -7476,8 +7476,8 @@
     "in_earnings_season": true
   },
   "OPHC": {
-    "last_updated": "2026-08-12T14:07:21.385750",
-    "in_earnings_season": true
+    "last_updated": "2026-12-11T06:19:38.613493",
+    "in_earnings_season": false
   },
   "OTF": {
     "last_updated": "2026-11-09T22:52:06.462305",
@@ -9189,6 +9189,10 @@
   },
   "VNCE": {
     "last_updated": "2026-12-10T03:43:02.820045",
+    "in_earnings_season": false
+  },
+  "BCML": {
+    "last_updated": "2026-12-11T05:45:01.463669",
     "in_earnings_season": false
   }
 }
