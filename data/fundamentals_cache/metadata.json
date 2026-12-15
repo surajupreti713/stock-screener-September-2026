@@ -2268,8 +2268,8 @@
     "in_earnings_season": true
   },
   "SHEN": {
-    "last_updated": "2026-08-14T14:12:33.696009",
-    "in_earnings_season": true
+    "last_updated": "2026-12-15T10:43:12.662440",
+    "in_earnings_season": false
   },
   "SHIP": {
     "last_updated": "2026-11-13T20:16:54.051642",
@@ -3868,8 +3868,8 @@
     "in_earnings_season": true
   },
   "RAIL": {
-    "last_updated": "2026-08-04T15:18:59.736246",
-    "in_earnings_season": true
+    "last_updated": "2026-12-15T10:39:10.580932",
+    "in_earnings_season": false
   },
   "RGNX": {
     "last_updated": "2026-11-09T22:57:21.565495",
@@ -9209,6 +9209,18 @@
   },
   "SCII": {
     "last_updated": "2026-12-12T06:26:38.054979",
+    "in_earnings_season": false
+  },
+  "ACNB": {
+    "last_updated": "2026-12-15T09:53:50.282541",
+    "in_earnings_season": false
+  },
+  "SKYD": {
+    "last_updated": "2026-12-15T10:43:41.689636",
+    "in_earnings_season": false
+  },
+  "SUNB": {
+    "last_updated": "2026-12-15T10:46:14.575115",
     "in_earnings_season": false
   }
 }
