@@ -1,0 +1,61 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2026-12-16
+Generated: 2026-12-16 06:48:50
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 3,727 stocks
+Analyzed: 1,976 stocks
+Processing Time: 62.1 minutes
+Actual TPS: 1.00
+🔴 Error Rate: 6.09%
+Buy Signals: 0
+Sell Signals: 0
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🟡 SPY Trend Classification:
+  Phase: 1 - Base Building
+  Trend: Consolidating
+  Current Price: $nan
+  🔴 50 SMA: $nan (slope: -0.1056)
+  🟢 200 SMA: $nan (slope: 0.0294)
+  🟡 Confidence: 60%
+
+Market Breadth (n=1976):
+  🟡 Phase 1 (Base Building): 1975 stocks (99.9%)
+  🟢 Phase 2 (Uptrend): 1 stocks (0.1%)
+  🟡 Phase 3 (Distribution): 0 stocks (0.0%)
+  🔴 Phase 4 (Downtrend): 0 stocks (0.0%)
+  🔴 Breadth Quality: Weak
+
+🔴 Market Regime: RISK-OFF
+
+Interpretation:
+  🔴 Defensive environment - raise cash, tighten stops
+  → Avoid new breakouts, focus on preservation
+============================================================
+
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 70) - 0 Total
+================================================================================
+
+✗ NO BUY SIGNALS TODAY
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 0 Total
+================================================================================
+
+✗ NO SELL SIGNALS TODAY
+
+
+================================================================================
+END OF SCAN
+================================================================================
