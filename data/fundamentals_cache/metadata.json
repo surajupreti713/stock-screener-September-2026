@@ -7336,8 +7336,8 @@
     "in_earnings_season": true
   },
   "CAC": {
-    "last_updated": "2026-08-11T13:31:38.517606",
-    "in_earnings_season": true
+    "last_updated": "2026-12-18T17:44:32.261222",
+    "in_earnings_season": false
   },
   "CVCO": {
     "last_updated": "2026-11-13T19:41:41.678304",
@@ -9505,6 +9505,14 @@
   },
   "ZDGE": {
     "last_updated": "2026-12-16T06:48:33.195611",
+    "in_earnings_season": false
+  },
+  "BRSL": {
+    "last_updated": "2026-12-18T17:43:33.040942",
+    "in_earnings_season": false
+  },
+  "MMED": {
+    "last_updated": "2026-12-18T18:10:24.184942",
     "in_earnings_season": false
   }
 }
