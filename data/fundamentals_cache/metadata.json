@@ -9518,5 +9518,13 @@
   "FRAF": {
     "last_updated": "2026-12-24T18:55:16.757134",
     "in_earnings_season": false
+  },
+  "AMPL": {
+    "last_updated": "2026-12-28T22:15:57.160787",
+    "in_earnings_season": false
+  },
+  "OPRT": {
+    "last_updated": "2026-12-28T22:54:09.515244",
+    "in_earnings_season": false
   }
 }
