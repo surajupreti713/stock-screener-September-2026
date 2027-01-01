@@ -1,0 +1,584 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2027-01-01
+Generated: 2027-01-01 20:06:45
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 1,489 stocks
+Analyzed: 1,045 stocks
+Processing Time: 24.8 minutes
+Actual TPS: 1.00
+🟡 Error Rate: 3.22%
+Buy Signals: 0
+🔴 Sell Signals: 412
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🔴 SPY Trend Classification:
+  Phase: 4 - Downtrend
+  Trend: Bearish
+  Current Price: $723.41
+  🔴 50 SMA: $733.79 (slope: -0.1396)
+  🟢 200 SMA: $734.29 (slope: 0.0304)
+  🟢 Confidence: 80%
+
+Market Breadth (n=1045):
+  🟡 Phase 1 (Base Building): 409 stocks (39.1%)
+  🟢 Phase 2 (Uptrend): 185 stocks (17.7%)
+  🟡 Phase 3 (Distribution): 3 stocks (0.3%)
+  🔴 Phase 4 (Downtrend): 448 stocks (42.9%)
+  🔴 Breadth Quality: Fair
+
+🔴 Market Regime: RISK-OFF
+
+Interpretation:
+  🔴 Defensive environment - raise cash, tighten stops
+  → Avoid new breakouts, focus on preservation
+============================================================
+
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 70) - 0 Total
+================================================================================
+
+✗ NO BUY SIGNALS TODAY
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 412 Total
+================================================================================
+
+
+################################################################################
+🚨 SELL #1: ALK | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $36.94
+🔴 RS: -0.767
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.3%
+  • 50 SMA declining (slope: -0.1053)
+  • High volume breakdown: 2.0x
+  • Weak RS rollover: -0.77
+FUNDAMENTAL SNAPSHOT - ALK
+No data available
+
+################################################################################
+🚨 SELL #2: CAPL | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $19.11
+🔴 RS: -1.067
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 19.3%
+  • 50 SMA declining (slope: -0.4435)
+  • High volume breakdown: 2.0x
+  • RS declining: -1.07
+FUNDAMENTAL SNAPSHOT - CAPL
+No data available
+
+################################################################################
+🚨 SELL #3: CBT | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $69.89
+🔴 RS: -1.056
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 11.9%
+  • 50 SMA declining (slope: -0.2905)
+  • High volume breakdown: 1.8x
+  • RS declining: -1.06
+FUNDAMENTAL SNAPSHOT - CBT
+No data available
+
+################################################################################
+🚨 SELL #4: CRK | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $12.57
+🔴 RS: -0.523
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.5%
+  • 50 SMA declining (slope: -0.4313)
+  • High volume breakdown: 1.7x
+  • Weak RS rollover: -0.52
+FUNDAMENTAL SNAPSHOT - CRK
+No data available
+
+################################################################################
+🚨 SELL #5: HUN | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $8.75
+🟡 RS: -0.038
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.5%
+  • 50 SMA declining (slope: -0.1039)
+  • High volume breakdown: 2.9x
+  • Weak RS rollover: -0.04
+FUNDAMENTAL SNAPSHOT - HUN
+No data available
+
+################################################################################
+🚨 SELL #6: INTT | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $12.62
+🔴 RS: -0.916
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 17.4%
+  • 50 SMA declining (slope: -0.2903)
+  • High volume breakdown: 1.5x
+  • Weak RS rollover: -0.92
+FUNDAMENTAL SNAPSHOT - INTT
+No data available
+
+################################################################################
+🚨 SELL #7: NX | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $18.27
+🔴 RS: -0.634
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 17.2%
+  • 50 SMA declining (slope: -0.3136)
+  • High volume breakdown: 1.7x
+  • Weak RS rollover: -0.63
+FUNDAMENTAL SNAPSHOT - NX
+No data available
+
+################################################################################
+🚨 SELL #8: OLN | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $15.91
+🟡 RS: -0.033
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.5%
+  • 50 SMA declining (slope: -0.1126)
+  • High volume breakdown: 4.2x
+  • Weak RS rollover: -0.03
+FUNDAMENTAL SNAPSHOT - OLN
+No data available
+
+################################################################################
+🚨 SELL #9: TBN | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $25.08
+🟡 RS: -0.380
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.9%
+  • 50 SMA declining (slope: -0.9270)
+  • High volume breakdown: 2.5x
+  • Weak RS rollover: -0.38
+FUNDAMENTAL SNAPSHOT - TBN
+No data available
+
+################################################################################
+🚨 SELL #10: LBRT | Score: 95/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $13.17
+🟢 RS: 0.898
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 5.2%
+  • 50 SMA declining (slope: -0.8830)
+  • High volume breakdown: 1.7x
+  • RS still positive: 0.90
+FUNDAMENTAL SNAPSHOT - LBRT
+No data available
+
+################################################################################
+🚨 SELL #11: TDAY | Score: 95/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $6.44
+🔴 RS: -0.765
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 4.5%
+  • 50 SMA declining (slope: -0.1925)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.76
+FUNDAMENTAL SNAPSHOT - TDAY
+No data available
+
+################################################################################
+🚨 SELL #12: TSLX | Score: 95/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $16.71
+🟡 RS: -0.274
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 3.0%
+  • 50 SMA declining (slope: -0.1034)
+  • High volume breakdown: 1.7x
+  • Weak RS rollover: -0.27
+FUNDAMENTAL SNAPSHOT - TSLX
+No data available
+
+################################################################################
+🚨 SELL #13: BCC | Score: 92/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $65.51
+🔴 RS: -1.041
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.0%
+  • 50 SMA declining (slope: -0.5002)
+  • High volume breakdown: 1.7x
+  • RS declining: -1.04
+FUNDAMENTAL SNAPSHOT - BCC
+No data available
+
+################################################################################
+🚨 SELL #14: KWY | Score: 92/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $8.52
+🔴 RS: -1.433
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.8%
+  • 50 SMA declining (slope: -0.3679)
+  • High volume breakdown: 1.6x
+  • RS declining: -1.43
+FUNDAMENTAL SNAPSHOT - KWY
+No data available
+
+################################################################################
+🚨 SELL #15: BCSF | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.68
+🟡 RS: -0.051
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (0.1%)
+  • 50 SMA declining (slope: -0.0947)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.05
+FUNDAMENTAL SNAPSHOT - BCSF
+No data available
+
+################################################################################
+🚨 SELL #16: BROS | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $36.19
+🔴 RS: -0.688
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.7%
+  • 50 SMA declining (slope: -0.3026)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.69
+FUNDAMENTAL SNAPSHOT - BROS
+No data available
+
+################################################################################
+🚨 SELL #17: FBK | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $50.16
+🔴 RS: -0.718
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 15.5%
+  • 50 SMA declining (slope: -0.2753)
+  • High volume breakdown: 2.1x
+  • Weak RS rollover: -0.72
+FUNDAMENTAL SNAPSHOT - FBK
+No data available
+
+################################################################################
+🚨 SELL #18: FUL | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $48.52
+🔴 RS: -0.599
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.1%
+  • 50 SMA declining (slope: -0.1457)
+  • Elevated volume: 1.3x
+  • Weak RS rollover: -0.60
+FUNDAMENTAL SNAPSHOT - FUL
+No data available
+
+################################################################################
+🚨 SELL #19: NGVT | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $60.92
+🟡 RS: -0.035
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 8.8%
+  • 50 SMA declining (slope: -0.5020)
+  • High volume breakdown: 1.5x
+  • Weak RS rollover: -0.04
+FUNDAMENTAL SNAPSHOT - NGVT
+No data available
+
+################################################################################
+🚨 SELL #20: NOG | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $22.62
+🟡 RS: -0.136
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 10.8%
+  • 50 SMA declining (slope: -0.3547)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.14
+FUNDAMENTAL SNAPSHOT - NOG
+No data available
+
+################################################################################
+🚨 SELL #21: PBH | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $48.40
+🔴 RS: -0.531
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.7%
+  • High volume breakdown: 1.5x
+  • Weak RS rollover: -0.53
+  • Failed breakout - closed back inside base
+FUNDAMENTAL SNAPSHOT - PBH
+No data available
+
+################################################################################
+🚨 SELL #22: SCCO | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $156.38
+🟡 RS: -0.237
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.7%
+  • 50 SMA declining (slope: -0.7124)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.24
+FUNDAMENTAL SNAPSHOT - SCCO
+No data available
+
+################################################################################
+🚨 SELL #23: VTS | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $14.26
+🟡 RS: -0.038
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.9%
+  • 50 SMA declining (slope: -0.5207)
+  • High volume breakdown: 1.9x
+  • Weak RS rollover: -0.04
+FUNDAMENTAL SNAPSHOT - VTS
+No data available
+
+################################################################################
+🚨 SELL #24: DFH | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.57
+🔴 RS: -3.042
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 39.1%
+  • 50 SMA declining (slope: -0.4794)
+  • Moderate volume: 1.2x
+  • Sharp RS decline: -3.04
+FUNDAMENTAL SNAPSHOT - DFH
+No data available
+
+################################################################################
+🚨 SELL #25: DX | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $10.14
+🟡 RS: -0.423
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.2%
+  • 50 SMA declining (slope: -0.1139)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.42
+FUNDAMENTAL SNAPSHOT - DX
+No data available
+
+################################################################################
+🚨 SELL #26: IE | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $6.48
+🟡 RS: -0.064
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 4.9%
+  • 50 SMA declining (slope: -1.1630)
+  • High volume breakdown: 3.2x
+  • Weak RS rollover: -0.06
+FUNDAMENTAL SNAPSHOT - IE
+No data available
+
+################################################################################
+🚨 SELL #27: KBDC | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $11.92
+🟡 RS: -0.312
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.5%
+  • 50 SMA declining (slope: -0.0865)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.31
+FUNDAMENTAL SNAPSHOT - KBDC
+No data available
+
+################################################################################
+🚨 SELL #28: CAVA | Score: 82/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $56.72
+🔴 RS: -1.214
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.5%
+  • Elevated volume: 1.5x
+  • RS declining: -1.21
+  • Failed breakout - closed back inside base
+FUNDAMENTAL SNAPSHOT - CAVA
+No data available
+
+################################################################################
+🚨 SELL #29: DHI | Score: 82/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $143.48
+🔴 RS: -1.247
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 13.0%
+  • 50 SMA declining (slope: -0.0069)
+  • Moderate volume: 1.1x
+  • RS declining: -1.25
+FUNDAMENTAL SNAPSHOT - DHI
+No data available
+
+################################################################################
+🚨 SELL #30: AA | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $37.24
+🟡 RS: -0.277
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 5.8%
+  • 50 SMA declining (slope: -0.3366)
+  • Elevated volume: 1.5x
+  • Weak RS rollover: -0.28
+FUNDAMENTAL SNAPSHOT - AA
+No data available
+
+================================================================================
+ADDITIONAL SELLS (382 more)
+================================================================================
+
+BHE, CIM, CNS, FC, GCO, IIIN, LEN, PAAS, PFLT, WFG
+WRBY, AAP, CCS, CDE, FND, GAP, GOLD, KBH, LZB, MHO
+MTH, OPFI, RCUS, RVLV, SPB, WGO, WSO, ACI, AGCO, AGO
+AMBQ, APAM, AZZ, BBT, BBVA, BCS, BKV, BMO, BRSL, BV
+C, CC, CF, CIEN, CM, CMP, CVS, CX, DDS, DECK
+DKS, EMN, EQT, ESI, FG, FLG, FUN, GBX, GIS, GL
+HE, HL, HMY, HOS, HSBC, HTH, INVX, IP, KGC, LAD
+LAZ, LEO, LNN, LVS, MC, MEC, MTB, MTX, MUFG, NFG
+NKE, NNI, NPO, OII, ONTO, ORA, PJT, PL, PPL, PRI
+PRK, Q, RIO, RJF, RNST, ROG, SD, SF, SGI, SON
+STT, TFC, THO, TPB, TRC, TSM, TT, UHAL, VRTS, WLK
+YELP, PRKS, ABX, AEM, AIT, ALG, AORT, AXP, BA, BAP
+BDC, BFS, BKSY, BWA, CE, CION, CLH, CPS, CTO, CVE
+DB, DCO, DEI, DOCN, ECVT, ESE, FPS, GHM, GNL, GSBD
+HIG, IMO, IPI, KB, KEP, KMT, KNX, L, LII, MFG
+MGA, MLI, MRP, NEM, NGVC, ODC, OIS, OKLO, OMF, OXY
+PKE, PPLC, PUK, RITM, ROK, RYN, SAH, SAN, SLF, SNA
+SRE, TALO, TRNO, TTI, UEC, UMAC, UMH, UNM, VMI, VOYG
+VRT, WMS, BBWI, BXC, CRM, FIG, GRBK, HGV, HOV, IBP
+SMG, TRAK, YETI, ABCB, ADM, ALB, APO, ARE, ASB, ASIX
+AVA, AX, BANC, BCH, BFAM, BFH, BKE, BLX, BNL, BOH
+BRC, BSAC, BURL, BVN, CAL, CAT, CBAN, CFG, CLB, CLS
+CMC, CMI, CNM, COF, CRC, CRCL, CTGO, CTVA, CVI, CVLG
+DBD, DCI, DEA, DEC, DOV, DVA, DVN, DY, EBF, EIG
+ENS, ENVA, ESAB, ETD, EXP, FAF, FBP, FHN, FICO, FITB
+FLO, FNB, FPI, GBCI, GDOT, GEF, GGG, GIL, GS, HIMS
+HLI, HLIO, HRL, HUBB, HUBS, HY, INFQ, ING, INGM, JEF
+JPM, KEX, KEY, KEYS, KNF, KOP, LEA, MCB, MCY, MMI
+MNTN, MOV, MS, MWA, NBHC, NHI, NPKI, OFG, ORCL, OTF
+OXM, PATH, PFS, PHI, PII, PINS, PNC, PNFP, POST, PRM
+QUAD, REX, RF, RSI, RY, SCI, SCM, SKM, SLGN, SM
+SMBK, SQM, SSB, STC, SXI, SYF, SYK, TAP, TFIN, TG
+TRN, TWLO, UGI, UMC, UNF, UNH, USB, VG, VTOL, WAL
+WES, WY, XYL, XZO, AESI, ALLY, AP, AROC, ATO, BAC
+BC, BOOT, BSM, BX, CCJ, CNP, CNX, CRGY, DELL, DLX
+ELA, FE, FIS, FIX, GOLF, HASI, HP, JCI, KRMN, LCII
+MTG, MTRN, MUX, NI, NOV, NREF, NVST, PBI, PSBD, RBA
+RES, REZI, TNC, TPL, TXT, UVV, VEL, VET, VICI, VPG
+VSH, WPC
+
+
+================================================================================
+END OF SCAN
+================================================================================
